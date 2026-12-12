@@ -1,0 +1,20 @@
+{
+  "name": "МастерКабинет — Органайзер мастера",
+  "short_name": "МастерКабинет",
+  "description": "Оффлайн-приложение для мастера маникюра, педикюра и подологии",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7F4",
+  "theme_color": "#B86B5E",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
