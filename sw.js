@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salon-master-v3';
+const CACHE_NAME = 'salon-master-v4';
 const PRECACHE_URLS = [
   './',
   './index.html',
